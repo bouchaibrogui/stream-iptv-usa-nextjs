@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "description": "Stream IPTV USA \u2014 stream-iptv-usa.com built in Next.js (App Router, TypeScript, Tailwind) in English: IPTV streaming on every device for USA viewers, Basic and Premium plans, blog articles, JSON-LD, sitemap and robots.",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "autoprefixer": "^10.0.0",
+    "postcss": "^8.0.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.5.0"
+  },
+  "name": "stream-iptv-usa-nextjs",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "start": "next start"
+  },
+  "version": "1.0.0"
+}
